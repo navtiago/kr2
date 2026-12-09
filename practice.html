@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практика — После дубля</title>
+  <link rel="icon" href="img/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="practice.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="index.html"><img src="img/mark.svg" alt="На главную"> После дубля</a>
+    <nav aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="notes.html">Конспект</a>
+      <a href="practice.html" aria-current="page">Практика</a>
+      <a href="author.html">Об авторе</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Практика</h1>
+    <nav class="inside" aria-label="Разделы практики">
+      <a href="#brief">Задание</a><a href="#plan">План съёмки</a>
+    </nav>
+    <section class="row" id="brief">
+      <div>
+        <h2>Три плана</h2>
+        <p>Придумай короткую сцену. Раздели её на три кадра и попробуй уложиться в хронометраж.</p>
+      </div>
+      <form id="exercise" action="https://posle-dublya-navtiago.gallantigloo32.chatgpt.site/api/plan" method="post">
+        <label>Название сцены
+          <input type="text" name="scene" value="Утро на кухне" required maxlength="70" pattern=".*\S.*">
+        </label>
+        <label>Длительность ролика в секундах
+          <input type="number" name="duration" value="30" min="6" max="180" required>
+        </label>
+        <fieldset>
+          <legend>Что снимаем?</legend>
+          <label><input type="radio" name="genre" value="portrait" checked> Портрет</label>
+          <label><input type="radio" name="genre" value="event"> Репортаж</label>
+          <label><input type="radio" name="genre" value="object"> Предмет</label>
+        </fieldset>
+        <p class="small">Название, длительность и жанр отправятся на учебный сервер. По ответу соберётся план.</p>
+        <button>Получить план</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+    <section id="plan" class="row">
+      <h2>План съёмки</h2>
+      <div aria-live="polite">
+        <h3 id="scene-title">Заполни задание выше</h3>
+        <ol id="shots"></ol>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="kr1/index.html">Контрольная № 1</a>
+    <a href="#top">К началу страницы</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Об авторе — После дубля</title>
+  <link rel="icon" href="img/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data/about.js"></script>
+  <script defer src="author.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="index.html"><img src="img/mark.svg" alt="На главную"> После дубля</a>
+    <nav aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="notes.html">Конспект</a>
+      <a href="practice.html">Практика</a>
+      <a href="author.html" aria-current="page">Об авторе</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Об авторе</h1>
+    <nav class="inside" aria-label="На странице">
+      <a href="#student">Студент</a><a href="#program">Программа</a><a href="#team">Контакты</a>
+    </nav>
+    <section id="student" class="person">
+      <img id="photo" src="img/portrait.jpg" alt="Егор Иванов">
+      <div>
+        <p class="label">Автор сайта</p>
+        <h2 id="student-name"></h2>
+        <p id="bio"></p>
+        <p><a id="email"></a></p>
+        <p id="links"></p>
+      </div>
+    </section>
+    <section class="row" id="program">
+      <h2 id="program-name"></h2>
+      <div><p id="description"></p><a id="program-link">Сайт программы</a></div>
+    </section>
+    <section class="row" id="team">
+      <h2>Контакты</h2>
+      <div id="staff"></div>
+    </section>
+  </main>
+  <footer>
+    <a href="kr1/index.html">Контрольная № 1</a>
+    <a href="#top">К началу страницы</a>
+  </footer>
+</body>
+</html>

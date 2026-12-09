@@ -1,0 +1,106 @@
+* { box-sizing: border-box; }
+:root { --ink: #20201e; --red: #b33120; --line: #b7b7ae; }
+body {
+  margin: auto;
+  width: min(1120px, 90%);
+  background: #f7f7f2;
+  color: var(--ink);
+  font: 1.1rem/1.5 Arial, sans-serif;
+}
+a { color: inherit; text-underline-offset: .22em; }
+a:hover, a[aria-current], h1 span { color: var(--red); }
+header, footer, nav, .brand, #links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 26px;
+}
+header, footer { padding: 22px 0; justify-content: space-between; font-size: 1rem; }
+header { border-bottom: 1px solid; }
+footer { margin-top: 55px; border-top: 1px solid; }
+.brand { gap: 9px; font-weight: bold; font-size: 1.2rem; }
+.brand img { width: 35px; }
+header a { text-decoration: none; }
+header a[aria-current], header a:hover { text-decoration: underline; }
+h1, h2 { font-family: Georgia, serif; font-weight: normal; letter-spacing: -.05em; }
+h1 { font-size: clamp(3rem, 8vw, 6.75rem); line-height: 1; margin: .62em 0; }
+h2 { font-size: clamp(2.1rem, 4vw, 3.2rem); line-height: 1.08; margin: 0; }
+h3 { font-size: 1.45rem; line-height: 1.16; margin: 0 0 .45em; }
+p { margin: 0 0 1em; }
+.cover, .row, .person { display: grid; align-items: start; gap: 5%; }
+.cover { grid-template-columns: 44fr 56fr; padding: 48px 0; align-items: center; }
+.cover h1 { font-size: clamp(5rem, 11vw, 9.5rem); line-height: .84; margin: .23em 0 .32em; }
+.lead { font-size: 1.22rem; max-width: 35ch; margin-bottom: 1.5em; }
+figure { margin: 0; }
+img { display: block; width: 100%; }
+.hero { aspect-ratio: 1.12; object-fit: cover; object-position: center 42%; }
+.label, figcaption { font: .9rem/1.4 "Courier New", monospace; }
+.label { color: var(--red); text-transform: uppercase; }
+figcaption { margin-top: .5em; }
+.inside { padding: 18px 0; border-top: 1px solid; font-size: 1rem; }
+.row, #student { border-top: 1px solid var(--line); padding: 44px 0; }
+.row { grid-template-columns: 34fr 66fr; }
+article + article { border-top: 1px solid var(--line); padding-top: 26px; margin-top: 26px; }
+.person { grid-template-columns: 26fr 74fr; align-items: center; }
+.person img { aspect-ratio: 1; object-fit: cover; }
+#student { grid-template-columns: 31fr 69fr; }
+#student img { aspect-ratio: 4/5; }
+#student h2 { margin-bottom: .5em; }
+#links, .small { font-size: 1rem; }
+.small { color: #565651; }
+.button, button {
+  display: inline-block;
+  background: var(--ink);
+  color: white;
+  font: 1rem Arial, sans-serif;
+  padding: .85em 1.35em;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+.button:hover, button:hover { color: white; background: var(--red); }
+button:disabled { opacity: .6; }
+label { display: block; margin-bottom: 18px; }
+input:not([type=radio]) {
+  width: 100%;
+  display: block;
+  padding: 11px;
+  margin-top: 4px;
+  font: inherit;
+  border: 1px solid #777;
+  background: white;
+}
+input { accent-color: var(--red); }
+fieldset { margin: 0 0 16px; padding: 14px; border: 1px solid var(--line); }
+fieldset label { display: inline-block; margin: 0 14px 0 0; }
+#status { margin-top: .8em; }
+#shots { padding-left: 1.4em; }
+li { padding: .3em 0; }
+:focus-visible { outline: 3px solid #3068af; outline-offset: 3px; }
+@media (max-width: 850px) {
+  .row { grid-template-columns: 1fr 2fr; }
+  .cover { padding: 32px 0; }
+  .cover h1 { font-size: 11vw; }
+  .lead { font-size: 1.05rem; }
+  .hero { aspect-ratio: 4/5; }
+  #team { grid-template-columns: 1fr; gap: 22px; }
+}
+@media (max-width: 650px) {
+  body { font-size: 1rem; }
+  header, header nav { width: 100%; }
+  header nav { justify-content: space-between; gap: 8px; font-size: .94rem; }
+  .cover, .row, #student { grid-template-columns: 1fr; gap: 24px; padding: 28px 0; }
+  .cover h1 { font-size: 23vw; }
+  .hero { aspect-ratio: 1.1; }
+  .inside, footer { column-gap: 16px; }
+  #student img { width: 70%; }
+  .person { grid-template-columns: 24fr 76fr; align-items: start; }
+  .person h3 { font-size: 1.15rem; }
+  .person a { overflow-wrap: anywhere; }
+  .label { font-size: .83rem; }
+  footer { margin-top: 22px; }
+}
+@media (max-width: 370px) {
+  header nav { display: grid; grid-template-columns: 1fr 1fr; }
+  .inside { gap: 8px 14px; }
+}

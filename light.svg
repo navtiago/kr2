@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <title>Схема света для интервью. Вид сверху</title>
+  <rect width="600" height="400" fill="#ecebe4"/>
+  <g font-family="Arial, sans-serif" fill="#262626" font-size="17">
+    <path d="M40 305V42H560V305M40 82V92" stroke="#242424" stroke-width="4" fill="none"/>
+    <path d="M55 108L402 72 402 296 55 215Z" fill="#ffdb6c" opacity=".8"/>
+    <rect x="36" y="106" width="19" height="111" fill="white" stroke="#171717" stroke-width="3"/>
+    <text x="69" y="168">Окно</text>
+    <g transform="translate(298 174) rotate(15)">
+      <ellipse cx="0" cy="-7" rx="49" ry="19" fill="#373737"/>
+      <circle r="26" fill="#eee" stroke="#111" stroke-width="3"/>
+      <path d="M-5 24L0 33 5 24" fill="#202020"/>
+    </g>
+    <text x="272" y="122">Герой</text>
+    <path d="M300 216V305" stroke="#595959" stroke-width="1.7" stroke-dasharray="6 5"/>
+    <path d="M257 310H341V350H257ZM282 306L274 286H326L318 306Z" fill="#202020"/>
+    <text x="267" y="377">Камера</text>
+    <path d="M445 131L405 240" stroke="#262626" stroke-width="12"/>
+    <path d="M445 131L405 240" stroke="white" stroke-width="7"/>
+    <text x="405" y="270">Отражатель</text>
+    <text x="42" y="377" fill="#626262" font-size="14">Вид сверху</text>
+  </g>
+</svg>
