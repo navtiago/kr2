@@ -12,7 +12,7 @@ async function loadAuthor() {
 
     document.getElementById("student-name").textContent = student.name;
     document.getElementById("bio").textContent = student.bio;
-    document.getElementById("photo").src = student.photo;
+    document.getElementById("abc").src = student.photo;
     document.getElementById("photo").alt = student.name;
     const email = document.getElementById("email");
     email.textContent = student.email;
