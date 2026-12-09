@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DOM_JS. Считываем информацию из DOM — До съёмки</title>
+  <title>DOM_JS. Считываем информацию из DOM</title>
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="first.css?v=26">
   <script defer src="dom.js"></script>
@@ -29,16 +29,18 @@
     <div class="passport" id="example">
       <section>
         <h2>Страница 2</h2>
-        <p>Кем выдан <b>Учебный пример</b></p>
-        <p>Код подразделения <b>000-000</b></p>
+        <small>Учебный макет паспорта. Реквизиты условные.</small>
+        <p>Кем выдан <b id="issuer">Учебный отдел</b></p>
+        <p>Дата выдачи <b>10.10.2020</b><br>Код подразделения <b>000-000</b></p>
       </section>
       <section>
         <h2>Страница 3</h2>
         <img src="portrait.jpg" alt="Егор Иванов">
         <p>Фамилия <b id="last">Иванов</b></p>
         <p>Имя <b id="first">Егор</b></p>
+        <div>Отчество <b id="middle">Иванович</b></div>
         <p>Год рождения <b id="year">2004</b></p>
-        <p>Место рождения <b>Город N</b></p>
+        <p>Место рождения <b id="place">Город N</b></p>
       </section>
     </div>
     <section id="console">
@@ -49,7 +51,9 @@ document.getElementsByTagName('p')[4].childNodes[1].innerText</code></pre>
       <button id="read">Считать данные</button>
       <output id="result" aria-live="polite"></output>
       <figure id="screenshot" hidden>
-        <img data-file="dom.png" alt="Браузер и результаты трёх команд в консоли DevTools">
+        <a href="dom.png" target="_blank" rel="noopener">
+          <img data-file="dom.png" alt="Браузер и результаты трёх команд в консоли DevTools">
+        </a>
         <figcaption>Фамилия, имя и год рождения из элементов страницы.</figcaption>
       </figure>
     </section>
