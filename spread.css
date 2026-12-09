@@ -1,0 +1,61 @@
+.first .spread {
+  width: min(100%, 980px);
+  margin: 20px auto 42px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 48px);
+}
+.first .spread figure {
+  margin: 0;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+}
+.first .spread [hidden] { display: none; }
+.first .spread figure img {
+  width: 100%;
+  max-height: 78vh;
+  margin: 0;
+  object-fit: contain;
+}
+.spread .passport { width: 100%; margin: 0; }
+.spread .passport section { padding: clamp(14px, 2vw, 22px); }
+.spread .passport section + section { border-top: 0; }
+.spread .passport h2 { margin: 0 0 12px; }
+.spread .passport p, .spread .passport .data-row { margin: 9px 0; font-size: 1.05rem; }
+.spread .controls { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.spread .controls button {
+  font-size: 1rem;
+  padding: 8px 12px;
+  line-height: 1.25;
+  letter-spacing: -.025em;
+  text-transform: none;
+}
+.spread .controls button + button { color: #141414; background: none; text-decoration: underline; }
+.spread .controls button + button:hover { color: #141414; }
+.spread #switch { font-size: clamp(1.3rem, 2.3vw, 1.9rem); padding: 8px 12px; margin: 20px auto 10px; }
+.first .spread .empty {
+  display: grid;
+  place-content: center;
+  gap: 14px;
+  padding: 26px;
+  width: 100%;
+  min-height: 260px;
+  border: 1px dashed #777;
+}
+.empty strong { font: 1.55rem/1.35 var(--serif); }
+.spread #photo-status { max-width: 39ch; }
+.first .spread .empty[hidden] { display: none; }
+.first .spread.no-photo figure { gap: 14px; }
+.first .local { margin-bottom: 32px; }
+@media (max-width: 740px) {
+  .first .spread { grid-template-columns: minmax(0, 1fr); max-width: 510px; }
+  .first .spread figure img { max-height: 65vh; }
+  .first .spread .empty { min-height: 130px; padding: 15px; }
+  .spread .passport section { text-align: left; }
+}
+@media print {
+  .first .spread figure, .first .spread .controls { display: none; }
+  .first .spread { display: block; max-width: 460px; }
+}
