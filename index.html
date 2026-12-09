@@ -5,35 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Заметки видеографа — После дубля</title>
   <link rel="icon" href="mark.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=26">
 
 </head>
-<body id="top">
+<body id="top" class="home">
   <header>
-    <a class="brand" href="index.html"><img src="mark.svg" alt=""> После дубля</a>
+    <a class="brand" href="index.html"><span>После<br>дубля<br>2026</span></a>
     <nav aria-label="Основное меню">
       <a href="index.html" aria-current="page">Главная</a>
       <a href="notes.html">Конспект</a>
       <a href="practice.html">Практика</a>
       <a href="author.html">Об авторе</a>
     </nav>
+    <a class="signature" href="author.html">Егор<br>Иванов<br>2026</a>
   </header>
   <main>
     <section class="cover">
-      <div>
-        <p class="label">Записки видеографа</p>
-        <h1>После<br><i>дубля</i><span>.</span></h1>
-        <p class="lead">Я Егор, снимаю видео в Петербурге. Собрал здесь то, о чём чаще всего вспоминаю уже за монтажным столом.</p>
-        <a class="button" href="notes.html">Читать конспект</a>
+      <h1>После<br>дубля</h1>
+      <div class="cover-links">
+        <a class="cover-index" href="notes.html">
+          <span>Записки видеографа</span>
+          <strong>Читать конспект</strong>
+        </a>
+        <nav aria-label="Разделы главной">
+          <a href="#before">До записи<br>Свет и камера</a>
+          <a href="#after">После записи<br>Монтаж и звук</a>
+        </nav>
       </div>
-      <figure>
-        <img src="portrait.jpg" alt="Егор Иванов" class="hero">
-        <figcaption>Егор Иванов / @navtiago</figcaption>
-      </figure>
     </section>
-    <nav class="inside" aria-label="Разделы главной">
-      <a href="#before">До записи</a><a href="#after">После записи</a>
-    </nav>
     <section class="row" id="before">
       <h2>До записи</h2>
       <div>
@@ -50,6 +49,14 @@
         <a href="practice.html">Собрать план съёмки</a>
       </div>
     </section>
+    <aside class="byline">
+      <img src="portrait.jpg" alt="Егор Иванов в кинозале">
+      <div>
+        <h2>Егор Иванов</h2>
+        <p>Я Егор, снимаю видео в Петербурге. Собрал здесь то, о чём чаще всего вспоминаю уже за монтажным столом.</p>
+        <a href="author.html">Об авторе</a>
+      </div>
+    </aside>
   </main>
   <footer>
     <a href="kr1.html">Контрольная № 1</a>
