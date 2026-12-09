@@ -26,7 +26,7 @@ h2 { font-size: 1.55rem; margin-bottom: .5em; }
 figure { margin: 22px 0; }
 img { max-width: 100%; }
 figcaption, caption { font: 1rem/1.4 Arial, sans-serif; color: #454545; }
-table { width: 100%; border-collapse: collapse; background-image: url("../img/grid.svg"); }
+table { width: 100%; border-collapse: collapse; background-image: url("grid.svg"); }
 td, th { border: 1px solid #687788; padding: 12px; text-align: left; }
 .thumb { width: 96px; display: block; }
 form { max-width: 490px; }
