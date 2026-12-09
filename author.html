@@ -6,8 +6,7 @@
   <title>Об авторе — После дубля</title>
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="style.css?v=26">
-  <script defer src="about.js"></script>
-  <script defer src="author.js"></script>
+  <script defer src="author.js?v=27"></script>
 </head>
 <body id="top">
   <header>
@@ -25,24 +24,39 @@
     <nav class="inside" aria-label="На странице">
       <a href="#student">Студент</a><a href="#program">Программа</a><a href="#team">Контакты</a>
     </nav>
-    <section id="student" class="person">
-      <img id="photo" src="portrait.jpg" alt="Егор Иванов">
-      <div>
-        <p class="label">Автор сайта</p>
-        <h2 id="student-name"></h2>
-        <p id="bio"></p>
-        <p><a id="email"></a></p>
-        <p id="links"></p>
-      </div>
-    </section>
-    <section class="row" id="program">
-      <h2 id="program-name"></h2>
-      <div><p id="description"></p><a id="program-link">Сайт программы</a></div>
-    </section>
-    <section class="row" id="team">
-      <h2>Контакты</h2>
-      <div id="staff"></div>
-    </section>
+    <p id="load-status" role="status"></p>
+    <noscript><p>Для отображения страницы включите JavaScript или <a href="about.json">откройте данные</a>.</p></noscript>
+    <div id="content" hidden>
+      <section id="student" class="person">
+        <img id="photo" alt="">
+        <div>
+          <p class="label">Автор сайта</p>
+          <h2 id="student-name"></h2>
+          <p id="bio"></p>
+          <p><a id="email"></a></p>
+          <p id="links"></p>
+        </div>
+      </section>
+      <section class="row" id="program">
+        <h2 id="program-name"></h2>
+        <div><p id="description"></p><a id="program-link">Сайт программы</a></div>
+      </section>
+      <section class="row" id="team">
+        <h2>Контакты</h2>
+        <div id="staff"></div>
+        <template id="person-card">
+          <article class="person">
+            <img alt="">
+            <div>
+              <div class="label"></div>
+              <h3></h3>
+              <p><a class="mail"></a></p>
+              <a class="profile">Профиль ВШЭ</a>
+            </div>
+          </article>
+        </template>
+      </section>
+    </div>
   </main>
   <footer>
     <a href="kr1.html">Контрольная № 1</a>

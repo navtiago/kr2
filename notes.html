@@ -6,8 +6,7 @@
   <title>Конспект — После дубля</title>
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="style.css?v=26">
-  <script defer src="notes.js"></script>
-  <script defer src="show-notes.js"></script>
+  <script defer src="show-notes.js?v=27"></script>
 </head>
 <body id="top">
   <header>
@@ -25,9 +24,13 @@
     <nav class="inside" aria-label="Темы">
       <a href="#camera">Камера</a><a href="#light">Свет</a><a href="#edit">Монтаж</a>
     </nav>
-    <section class="row" id="camera"><h2>Камера</h2><div class="notes"></div></section>
-    <section class="row" id="light"><h2>Свет</h2><div class="notes"></div></section>
-    <section class="row" id="edit"><h2>Монтаж</h2><div class="notes"></div></section>
+    <p id="load-status" role="status"></p>
+    <noscript><p>Для отображения страницы включите JavaScript или <a href="notes.json">откройте данные</a>.</p></noscript>
+    <div id="content" hidden>
+      <section class="row" id="camera"><h2>Камера</h2><div class="notes"></div></section>
+      <section class="row" id="light"><h2>Свет</h2><div class="notes"></div></section>
+      <section class="row" id="edit"><h2>Монтаж</h2><div class="notes"></div></section>
+    </div>
     <p><a class="button" href="practice.html">Перейти к практике</a></p>
   </main>
   <footer>
